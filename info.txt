@@ -1,0 +1,16 @@
+Desktop Interface:
+Title: 
+Subtitle
+Items
+booking_date
+
+React native:
+- pull the booking data
+- display item 
+
+(Axios)
+
+Backend (NodeJS): 
+- express
+    - pull booked ads
+    - Submit bookings
